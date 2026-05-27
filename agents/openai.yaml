@@ -1,0 +1,5 @@
+interface:
+  display_name: "Static Landing Migration"
+  short_description: "Convert infected PHP sites to static"
+  default_prompt: "Use $static-landing-migration to convert this framework landing page into a clean static package and audit it."
+
